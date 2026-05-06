@@ -212,4 +212,4 @@ Through this project, you can learn:
 ---
 
 # Author
-Developed by Om Mahale as a Spring Boot backend project for classroom and student management.
+Developed by Diksha Vispute as a Spring Boot backend project for classroom and student management.
