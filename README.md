@@ -1,8 +1,6 @@
 # EduTrack---Classroom-Student-Management-Portal
 Spring Boot REST API for managing batch details with MongoDB, supporting CRUD operations including create, read, update, and delete using a clean layered architecture.
 
-# EduTrak Classroom Student Management Portal
-
 ## Project Overview
 EduTrak Classroom Student Management Portal is a Java Spring Boot based web application developed for managing classroom and student-related activities efficiently. The system provides functionalities for handling batch information, student records, and classroom management through REST APIs.
 
